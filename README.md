@@ -1,16 +1,22 @@
-## Hi there 👋
+# Dianli Zhao, MBA, PMP
 
-<!--
-**DianliZ/DianliZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Operations & Strategic Programs Leader**
 
-Here are some ideas to get you started:
+Business Judgment · Operational Excellence · Cross-Functional Leadership
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I turn complex business problems into practical operating solutions. My approach combines analytical judgment, structured problem-solving, and cross-functional execution to identify root causes, support better decisions, and build sustainable operating mechanisms.
+
+## Professional focus
+
+- Business Operations & Strategic Programs
+- Operational Excellence & Process Improvement
+- Quality & Governance
+- Intelligence & Decision Support
+- Digital Enablement
+- Organizational Capability Development
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/dianlizhao)
