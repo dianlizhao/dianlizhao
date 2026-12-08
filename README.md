@@ -1,6 +1,6 @@
 # Dianli Zhao, MBA, PMP
 
-![AI-Enabled Business Transformation & Operations — From evidence to action](assets/profile-banner.svg)
+![The Road Goes On](assets/road-journey-LinkedIn.jpg)
 
 ## About
 
