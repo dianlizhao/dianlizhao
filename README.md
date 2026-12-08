@@ -1,5 +1,7 @@
 # Dianli Zhao, MBA, PMP
 
+**AI-Enabled Business Transformation & Operations**
+
 ![The Road Goes On](assets/road-journey-LinkedIn.jpg)
 
 ## About
