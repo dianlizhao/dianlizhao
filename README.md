@@ -1,43 +1,28 @@
-# Dianli Zhao, MBA, PMP
+# Dianli
 
 **AI-Enabled Business Transformation & Operations**
+
+MBA · PMP
 
 ![The Road Goes On](assets/road-journey-LinkedIn.jpg)
 
 ## About
 
-I work at the intersection of business operations, program management, operational excellence, and AI-enabled business transformation.
+I work in business operations and program management. I like understanding why problems keep happening and finding a practical way to fix them.
 
-I turn ambiguous business challenges into practical, repeatable solutions by identifying root causes, connecting fragmented information, aligning stakeholders, and supporting informed decisions.
+My experience spans customer service and training, finance and channel operations, quality, app review, and program and communications work. The settings were very different, but the questions were often the same: where is the result really decided, and what would keep working after I move on?
 
-My professional experience spans quality management, channel finance, organizational capability development, and strategic programs. I apply the same business discipline to independent AI-assisted projects, with an emphasis on human judgment, structured execution, and evidence-based validation.
+I use the tools I have, from spreadsheets and automation to AI, to make work easier. I built my portfolio website with AI tools, under my own standards and review. The judgment stays with people.
 
-## Areas of expertise
+## What I keep coming back to
 
-| Business & execution | Transformation & governance |
-| --- | --- |
-| Business Operations & Program Management | AI-Enabled Business Transformation |
-| Operational Excellence & Process Improvement | AI-Assisted Product Development |
-| Cross-Functional Alignment | Project Portfolio Management |
-| Quality Management & Risk Controls | AI Workflow Design & Governance |
-| Business Intelligence & Decision Support | Knowledge Management & Workflow Automation |
-| Organizational Capability Development | Multi-Agent Orchestration |
+- **Look past my own step.** Doing my part well doesn't always change the result.
+- **Change the question.** When work piles up, a different question can help more than working faster.
+- **Leave something that keeps working.** I try to build things others can keep using.
 
-## Independent AI practice
+**Do the right thing, not just do things right.**
 
-- **Product development:** Translate concepts into requirements, solution designs, and tested deliverables.
-- **Adaptive learning:** Prototype personalized learning workflows and evidence-based feedback.
-- **Knowledge management and publishing:** Transform source material into structured, reusable knowledge assets.
-- **Portfolio management:** Build mechanisms for prioritization, dependencies, delivery tracking, and recovery.
-- **AI governance:** Define human approval, role responsibilities, evidence requirements, and independent review.
-- **Professional capability development:** Build structured learning, assessment, and progress-tracking workflows.
+## Read more
 
-## How I work
-
-Understand the business → Identify the right problem → Assess evidence → Design practical solutions → Align stakeholders → Execute → Validate → Improve.
-
-**Do the right things, not just do things right.**
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/dianlizhao)
+- Case studies and working methods: [dianlizhao.github.io](https://dianlizhao.github.io)
+- Connect: [LinkedIn](https://www.linkedin.com/in/dianlizhao)
